@@ -29,7 +29,7 @@
     },
     "require": {
         "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
-        "laminas/laminas-servicemanager": "^3.22.0",
+        "laminas/laminas-servicemanager": "^3.22.0 || ^4.5",
         "laminas/laminas-stdlib": "^3.7.1"
     },
     "require-dev": {
